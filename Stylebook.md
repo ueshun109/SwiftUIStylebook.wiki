@@ -1,0 +1,9 @@
+## Half modal
+Display half modal. The UI of the sheet can be written in Swift UI.
+
+<img width="200" src="https://user-images.githubusercontent.com/37301330/133871865-0d1cb4bc-fe4c-47c9-b563-09012c0f4f4f.gif">
+
+## Photo picker with half modal
+Display photo picker with half modal. Currently support only image.
+
+<img width="200" src="https://user-images.githubusercontent.com/37301330/133871824-9f747f49-9e6e-4f81-821d-b96ceb68316a.gif">
