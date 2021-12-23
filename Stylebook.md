@@ -12,3 +12,8 @@ Display photo picker with half modal. Currently support only image.
 Swipe views with tabs. Similar to TabLayout + ViewPager for android.
 
 <img width="200" src="https://user-images.githubusercontent.com/37301330/141644028-5821438d-a60d-4158-82d7-49f688c73f21.gif">
+
+## Accordion(Hierarchical list)
+View representing a hierarchical list with accordion animation
+
+<img width="200" src="https://user-images.githubusercontent.com/37301330/147230568-76a4d906-eba3-4723-98de-78c3aa45e311.gif">
